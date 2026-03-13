@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #ffe0ec;
+  text-align: center;
+}
+
+#welcome, #celebration, #slideshow {
+  padding: 50px 20px;
+}
+
+button {
+  background: #ff4b91;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.1em;
+  margin-top: 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #ff2670;
+}
+
+.cake {
+  font-size: 3em;
+  margin-top: 30px;
+  color: #ff3399;
+}
+
+canvas#confetti {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.slider {
+  max-width: 400px;
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.slide {
+  width: 100%;
+  display: none;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  display: block;
+}
